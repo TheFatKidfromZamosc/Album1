@@ -1,0 +1,83 @@
+﻿Gorillaz
+"Plastic Beach"
+16
+2008
+113430102
+
+My Chemical Romance
+"The Black Parade"
+14
+2006
+304666444
+
+Wilki
+"wilki"
+16
+1992
+4000230
+
+30 Seconds To Mars
+"A Beautiful Lie"
+13
+2009
+300120222
+
+30 Seconds To Mars
+"This Is War"
+15
+2009
+22000000
+
+Magdalena Bay
+"Imaginal Disk"
+15
+2024
+434042
+
+Radiohead
+"OK Computer"
+12
+1994
+25345545454adas3
+
+Metallica
+"Metallica"
+12
+1991
+1506404300
+
+Meskie Granie Orkiestra 2022
+"Meskie Granie 2022"
+30
+2022
+243085
+
+Krzysztof Zalewski
+"Zloto"
+11
+2016
+4586200
+
+The Cure
+"Disintegration"
+11
+1989
+130000560
+
+Pink Floyd
+"Wish You Were Here"
+6
+1975
+4443324533
+
+Depeche Mode
+"Spirit"
+17
+2017
+24300453
+
+Faith No More
+"Angel Dust"
+14
+1992
+55384200
